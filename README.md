@@ -45,7 +45,7 @@ I’m a Senior Analyst, MS Data Science student at UT Austin, and a writer turni
 *THIS IS A PLAY ABOUT GOD* (directed by Rachel Johns) premiered at the 2026 District Fringe Festival in Washington, D.C.—a crowded festival environment where dozens of shows compete for the same local audiences and press attention. With zero existing following and no dedicated marketing agency, I built `@thisisaplayaboutgod` from scratch to give the show an unmistakable visual identity, turn casual scrollers into ticket buyers, and earn local media coverage.
 
 ### Strategy & Visual Identity
-* **Formal Brand System:** Built a 3-page Canva style guide before launching the social rollout, locking in the high-contrast black, teal, pink, and yellow palette, typography, and layout rules.
+* **Formal Brand System:** Built a Canva style guide before launching the social rollout, locking in the high-contrast black, teal, pink, and yellow palette, typography, and layout rules.
 * **Data-Forward & Press-Native Formats:** Converted real-time ticket availability into color-coded status cards and packaged press pulls from *DC Theater Arts*, *City Cast DC*, and *BroadwayWorld* into clean, repostable social proof graphics.
 * **Repeatable Templates:** Created modular character cards and quote-card layouts that kept the visual voice consistent while allowing fast turnaround throughout the festival run.
 * **Multi-Channel Funnel:** Connected the Instagram bio and story links directly to the festival ticketing page, a custom [Bonfire merch store](https://www.bonfire.com/store/this-is-a-play-about-god/), and the production's fundraising campaign.
