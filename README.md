@@ -27,9 +27,7 @@ I’m a Senior Analyst, MS Data Science student at UT Austin, and a writer turni
 
 ## 2. Motion Graphics (Short-Form Social)
 
-<video autoplay loop muted playsinline width="400">
-  <source src="images/bikeshare-motion.mp4" type="video/mp4">
-</video>
+![Animated D.C. Bikeshare E-Bike Surge](images/bikeshare-motion.gif)
 
 * **Format:** 10-second loop built for LinkedIn & Instagram Reels (1080 × 1350)
 * **Tools:** Canva (animated export) / CapCut
