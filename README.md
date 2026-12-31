@@ -2,7 +2,7 @@
 
 I’m a Senior Analyst, MS Data Science student at UT Austin, and a writer turning complex datasets and real-time trends into scroll-stopping stories, charts, and social campaigns.
 
-**Links:** [Resume (PDF)](Aimee_Dastin_Resume.pdf) · [GitHub](https://github.com/aimeedvr) · [LinkedIn](https://www.linkedin.com/in/aimee-dastin-632599156) · [Playwriting Portfolio](https://aimeedvr.github.io/aimee.dastin.playwriting/) · aimeedvr@gmail.com
+**Links:** [Resume (PDF)](images/Aimee_Dastin_Resume.pdf) · [GitHub](https://github.com/aimeedvr) · [LinkedIn](https://www.linkedin.com/in/aimee-dastin-632599156) · [Playwriting Portfolio](https://aimeedvr.github.io/aimee.dastin.playwriting/) · aimeedvr@gmail.com
 
 ---
 
